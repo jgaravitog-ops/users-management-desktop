@@ -388,6 +388,21 @@ La consulta se desarrolla siguiendo la arquitectura hexagonal del proyecto:
 La consulta se encuentra integrada en el menú principal como opción número 16.
 
 ------------------------------------------------------------------------
+## Diagramas de la base de datos
+
+En esta sección se encuentran los diagramas que representan la estructura y organización de la base de datos Álbum Musical.
+
+### Diagrama Entidad-Relación (DER)
+
+Representa las entidades de la base de datos, sus atributos y las relaciones entre ellas.
+
+![Diagrama Entidad-Relación](DER_albumdemusica.jpg)
+
+### Modelo Relacional (MR)
+
+Representa la transformación del modelo entidad-relación al modelo relacional, incluyendo las tablas, sus atributos y las relaciones mediante claves primarias y foráneas.
+
+![Modelo Relacional](MR_Album.jpeg)
 
 ## Exportación de reportes
 
